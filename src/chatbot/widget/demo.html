@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Widget demo page</title>
+  <link rel="icon" href="data:,">
+  <style>
+    /* Deliberately aggressive host-page styles: the widget must look the same regardless. */
+    * { font-family: Georgia, serif !important; }
+    button { background: hotpink; border: 4px dashed lime; font-size: 22px; }
+    p, li { color: #444; line-height: 1.7; }
+    body { margin: 0; background: #fafaf9; color: #1c1917; }
+    header { padding: 20px 24px; background: #1c1917; color: #fafaf9; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px; }
+    .card { background: #fff; border: 1px solid #e7e5e4; border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+    code { background: #f5f5f4; padding: 2px 6px; border-radius: 4px; font-family: ui-monospace, monospace !important; }
+  </style>
+</head>
+<body>
+  <header><strong>Demo host page</strong> &middot; any website that embeds the chat widget</header>
+  <main>
+    <h1>Chat widget demo</h1>
+    <p>The chat bubble in the bottom-right corner is loaded with one script tag:</p>
+    <div class="card"><code>&lt;script src="/widget.js" data-site-key="demo" async&gt;&lt;/script&gt;</code></div>
+    <p>This page has intentionally ugly global styles (serif everywhere, pink dashed buttons). The
+      widget renders inside a Shadow DOM, so none of it leaks in.</p>
+    <div class="card">
+      <h2>Things to try</h2>
+      <ul>
+        <li>Ask a product question, e.g. "What fixtures do you have for freezer doors?"</li>
+        <li>Ask something the knowledge base can't answer, then leave a name and email.</li>
+        <li>Ask an off-topic question, e.g. "What is the capital of France?"</li>
+        <li>Navigate to <a href="/demo?page=2">another page</a>: the conversation continues.</li>
+        <li>Resize the window below 480px wide: the panel goes full screen.</li>
+        <li>Keyboard: Tab to the bubble, Enter to open, Esc to close.</li>
+      </ul>
+      <p><button type="button">A host-page button</button></p>
+    </div>
+    <p style="height: 60vh">Scroll filler so the page is taller than the window.</p>
+  </main>
+  <script src="/widget.js" data-site-key="demo" data-title="Chat with us" async></script>
+</body>
+</html>
